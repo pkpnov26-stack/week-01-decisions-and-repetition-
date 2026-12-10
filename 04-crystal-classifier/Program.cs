@@ -1,6 +1,23 @@
-int energy = 52;
+int energy = 20;
 string classification = "";
 
-// TODO: Sett classification med if / else if / else.
+if (energy < 40)
 
-Console.WriteLine($"Classification: {classification}");
+{
+    classification = "Low";
+}
+
+else if (energy <= 70)
+
+{
+    classification = "Medium";
+}
+
+else 
+
+{
+    classification = "High";
+}
+
+
+    Console.WriteLine($"Classification: {classification}"); 
