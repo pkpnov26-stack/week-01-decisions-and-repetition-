@@ -1,22 +1,27 @@
 int energy = 20;
 string classification = "";
 
-if (energy < 40)
+if (energy < 20)
 
 {
-    classification = "Low";
+    classification = "Dormant";
 }
 
-else if (energy <= 70)
+else if (energy <= 49)
 
 {
-    classification = "Medium";
+    classification = "Stable";
 }
 
+else if (energy <= 79)
+
+{
+    classification = "Unstable";
+}
 else 
 
 {
-    classification = "High";
+    classification = "Critical";
 }
 
 
